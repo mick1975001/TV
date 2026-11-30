@@ -46,6 +46,15 @@
       "filter": 1
     },
     {
+      "key": "api1080zykucom",
+      "name": "❤优质资源 [1080P]",
+      "type": 1,
+      "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
       "key": "wwwhongniuzy2com",
       "name": "🐂┃红牛┃采集",
       "type": 1,
@@ -59,6 +68,15 @@
       "name": "如意资源 [1080P]",
       "type": 1,
       "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
+      "key": "360zycom",
+      "name": "360zy [1080P]",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -82,10 +100,10 @@
       "filter": 1
     },
     {
-      "key": "360zycom",
-      "name": "360zy [1080P]",
+      "key": "cjlziapicom",
+      "name": "🥑┃量子┃采集 [1080P]",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -96,5 +114,5 @@
   "flags": [],
   "spider": "",
   "wallpaper": "",
-  "warningText": "自建源 共10个站点 全部为实测可出片 构建于 2026-11-29"
+  "warningText": "自建源 共12个站点 全部为实测可出片 构建于 2026-11-30"
 }
