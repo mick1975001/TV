@@ -19,19 +19,19 @@
       "filter": 1
     },
     {
-      "key": "cdndzzyapicom",
-      "name": "大众影视 [720P]",
+      "key": "wwwmdzyapicom",
+      "name": "魔都资源 [1080P]",
       "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
     },
     {
-      "key": "wwwmdzyapicom",
-      "name": "魔都资源 [1080P]",
+      "key": "cdndzzyapicom",
+      "name": "大众影视 [720P]",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -46,19 +46,19 @@
       "filter": 1
     },
     {
-      "key": "cjrycjapicom",
-      "name": "如意资源 [1080P]",
+      "key": "jinyingzycom",
+      "name": "金鹰资源(切)",
       "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
+      "api": "http://jinyingzy.com/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
     },
     {
-      "key": "jinyingzycom",
-      "name": "金鹰资源(切)",
+      "key": "360zycom",
+      "name": "360zy [1080P]",
       "type": 1,
-      "api": "http://jinyingzy.com/provide/vod",
+      "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -69,5 +69,5 @@
   "flags": [],
   "spider": "",
   "wallpaper": "",
-  "warningText": "自建源 共7个站点 全部为实测可出片 构建于 2026-12-02"
+  "warningText": "自建源 共7个站点 全部为实测可出片 构建于 2026-12-03"
 }
