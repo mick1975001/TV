@@ -11,18 +11,9 @@
     },
     {
       "key": "apimaoyanapitop",
-      "name": "猫眼资源",
+      "name": "猫眼资源 [1080P]",
       "type": 1,
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filter": 1
-    },
-    {
-      "key": "cdndzzyapicom",
-      "name": "大众影视 [720P]",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -46,6 +37,42 @@
       "filter": 1
     },
     {
+      "key": "cdndzzyapicom",
+      "name": "大众影视 [720P]",
+      "type": 1,
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
+      "key": "apiapibdzycom",
+      "name": "❤百度 [网盘]",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
+      "key": "wwwhongniuzy2com",
+      "name": "🐂┃红牛┃采集",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
+      "key": "xiguazytv",
+      "name": "西瓜资源 [1080P]",
+      "type": 1,
+      "api": "https://xiguazy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
       "key": "jinyingzycom",
       "name": "金鹰资源(切)",
       "type": 1,
@@ -62,15 +89,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
-    },
-    {
-      "key": "wwwhongniuzy2com",
-      "name": "🐂┃红牛┃采集",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filter": 1
     }
   ],
   "lives": [],
@@ -78,5 +96,5 @@
   "flags": [],
   "spider": "",
   "wallpaper": "",
-  "warningText": "自建源 共8个站点 全部为实测可出片 构建于 2026-12-04"
+  "warningText": "自建源 共10个站点 全部为实测可出片 构建于 2026-12-05"
 }
