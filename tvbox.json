@@ -28,6 +28,15 @@
       "filter": 1
     },
     {
+      "key": "ikunzyapicom",
+      "name": "❤ikun资源 [1080P]",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
       "key": "wwwmdzyapicom",
       "name": "魔都资源 [1080P]",
       "type": 1,
@@ -46,10 +55,10 @@
       "filter": 1
     },
     {
-      "key": "ikunzyapicom",
-      "name": "❤ikun资源 [1080P]",
+      "key": "cjrycjapicom",
+      "name": "如意资源 [1080P]",
       "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -59,15 +68,6 @@
       "name": "金鹰资源(切)",
       "type": 1,
       "api": "http://jinyingzy.com/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filter": 1
-    },
-    {
-      "key": "cjrycjapicom",
-      "name": "如意资源 [1080P]",
-      "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -87,5 +87,5 @@
   "flags": [],
   "spider": "",
   "wallpaper": "",
-  "warningText": "自建源 共9个站点 全部为实测可出片 构建于 2026-12-10"
+  "warningText": "自建源 共9个站点 全部为实测可出片 构建于 2026-12-11"
 }
