@@ -28,6 +28,15 @@
       "filter": 1
     },
     {
+      "key": "apiwujinapicom",
+      "name": "♾️┃无尽┃采集 [720P]",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
       "key": "wwwmdzyapicom",
       "name": "魔都资源 [1080P]",
       "type": 1,
@@ -55,19 +64,28 @@
       "filter": 1
     },
     {
-      "key": "cjrycjapicom",
-      "name": "如意资源 [1080P]",
+      "key": "xiguazytv",
+      "name": "西瓜资源 [1080P]",
       "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://xiguazy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
     },
     {
-      "key": "360zycom",
-      "name": "360zy [1080P]",
+      "key": "api1080zykucom",
+      "name": "❤优质资源 [1080P]",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod",
+      "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
+      "key": "cjrycjapicom",
+      "name": "如意资源 [1080P]",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -80,6 +98,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
+    },
+    {
+      "key": "360zycom",
+      "name": "360zy [1080P]",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
     }
   ],
   "lives": [],
@@ -87,5 +114,5 @@
   "flags": [],
   "spider": "",
   "wallpaper": "",
-  "warningText": "自建源 共9个站点 全部为实测可出片 构建于 2026-12-16"
+  "warningText": "自建源 共12个站点 全部为实测可出片 构建于 2026-12-17"
 }
