@@ -28,19 +28,28 @@
       "filter": 1
     },
     {
-      "key": "ikunzyapicom",
-      "name": "❤ikun资源 [1080P]",
+      "key": "wwwhongniuzy2com",
+      "name": "🐂┃红牛┃采集",
       "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
     },
     {
-      "key": "wwwhongniuzy2com",
-      "name": "🐂┃红牛┃采集",
+      "key": "api1080zykucom",
+      "name": "❤优质资源 [1080P]",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
+      "key": "cjrycjapicom",
+      "name": "如意资源 [1080P]",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -55,10 +64,10 @@
       "filter": 1
     },
     {
-      "key": "xiguazytv",
-      "name": "西瓜资源 [1080P]",
+      "key": "cjlziapicom",
+      "name": "🥑┃量子┃采集 [1080P]",
       "type": 1,
-      "api": "https://xiguazy.tv/api.php/provide/vod/",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -71,6 +80,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
+    },
+    {
+      "key": "xiguazytv",
+      "name": "西瓜资源 [1080P]",
+      "type": 1,
+      "api": "https://xiguazy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
     }
   ],
   "lives": [],
@@ -78,5 +96,5 @@
   "flags": [],
   "spider": "",
   "wallpaper": "",
-  "warningText": "自建源 共8个站点 全部为实测可出片 构建于 2026-12-19"
+  "warningText": "自建源 共10个站点 全部为实测可出片 构建于 2026-12-20"
 }
