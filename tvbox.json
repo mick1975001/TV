@@ -28,15 +28,6 @@
       "filter": 1
     },
     {
-      "key": "wwwhongniuzy2com",
-      "name": "🐂┃红牛┃采集",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filter": 1
-    },
-    {
       "key": "cjrycjapicom",
       "name": "如意资源 [1080P]",
       "type": 1,
@@ -55,10 +46,19 @@
       "filter": 1
     },
     {
-      "key": "xiguazytv",
-      "name": "西瓜资源 [720P]",
+      "key": "wwwhongniuzy2com",
+      "name": "🐂┃红牛┃采集",
       "type": 1,
-      "api": "https://xiguazy.tv/api.php/provide/vod/",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1
+    },
+    {
+      "key": "360zycom",
+      "name": "360zy [1080P]",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1
@@ -69,5 +69,5 @@
   "flags": [],
   "spider": "",
   "wallpaper": "",
-  "warningText": "自建源 共7个站点 全部为实测可出片 构建于 2026-12-27"
+  "warningText": "自建源 共7个站点 全部为实测可出片 构建于 2026-12-28"
 }
